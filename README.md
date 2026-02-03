@@ -12,7 +12,7 @@ This is a Java-based Complaint Management and Feedback System that allows users 
 
 ## Technologies Used
 - Java
-- SQL (MySQL or similar)
+- MySQL
 - JDBC
 
 ## How to Run
